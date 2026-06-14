@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Cached dataset (re-downloaded on first run)
+data/results.csv
+
+# Secrets / local config
+.streamlit/secrets.toml
+.env
+
+# Claude Code session files
+.claude/
+
+# OS
+.DS_Store

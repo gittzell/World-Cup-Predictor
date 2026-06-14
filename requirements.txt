@@ -1,0 +1,14 @@
+# Core model + data
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+
+# Dashboard
+streamlit>=1.30
+altair>=5.0
+
+# LLM match previews (optional at runtime)
+anthropic>=0.40
+
+# Optional enhancements (Club Elo / FIFA ratings) — not required for the baseline
+# soccerdata>=1.8
